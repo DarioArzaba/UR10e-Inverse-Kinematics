@@ -15,8 +15,8 @@
 2. Download the [Virtual Machine](https://www.universal-robots.com/download/) (VMWare) for the UR10e robot
 3. Clone the Repo
    ```sh
-   git clone https://github.com/DarioArzaba/CobotURSimulation.git
-   cd CobotURSimulation
+   git clone https://github.com/DarioArzaba/UR10e-Inverse-Kinematics.git
+   cd UR10e-Inverse-Kinematics
    ```
 4. Modify the desired parameters and movements of the robot at the end of the `FinalModuleInverseKinematic.py` Python script.
 5. Open the virtual machine and upload the Python file to the virtual pendant.
